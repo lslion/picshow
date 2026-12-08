@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电子相框</string>
+
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="enabled">已启用</string>
+    <string name="disabled">已停用</string>
+
+    <!-- 主界面 -->
+    <string name="no_photos">目录中没有找到可播放的图片或视频\n请到设置中选择相册目录</string>
+    <string name="open_settings_hint">点按：下一张　双击：停止/继续　长按：菜单</string>
+
+    <!-- 设置页标题 -->
+    <string name="settings_title">设置</string>
+    <string name="section_source">照片来源</string>
+    <string name="section_playback">播放设置</string>
+    <string name="section_schedule">定时播放</string>
+    <string name="section_bluetooth">蓝牙遥控接收</string>
+    <string name="section_screen">屏幕与权限</string>
+
+    <string name="photo_dir">照片目录</string>
+    <string name="photo_dir_pick">选择目录</string>
+    <string name="photo_dir_empty">未设置</string>
+    <string name="photo_count">共 %d 张图片</string>
+
+    <string name="order_mode">播放顺序</string>
+    <string name="order_random">随机</string>
+    <string name="order_sequential">顺序</string>
+    <string name="interval">每张停留时间</string>
+    <string name="interval_fmt">%d 秒</string>
+    <string name="effects">切换动效</string>
+    <string name="effects_random_from">从已启用的动效中随机选择</string>
+    <string name="multi_photo">多图显示</string>
+    <string name="multi_one_label">单张全屏</string>
+    <string name="multi_two_label">两张同屏</string>
+    <string name="multi_three_label">三张同屏</string>
+    <string name="multi_four_label">四张同屏</string>
+    <string name="multi_auto_label">自动混合（推荐）</string>
+    <string name="order_now">当前：%s</string>
+    <string name="dir_need_permission">需要存储权限才能浏览目录，请先在"屏幕与权限"中授权</string>
+    <string name="schedule_full">最多只能添加 5 条时间段</string>
+    <string name="schedule_saved">已保存</string>
+    <string name="schedule_need_days">请至少选择一个重复日</string>
+    <string name="dir_selected">已选择照片目录</string>
+    <string name="fit_mode">画面填充</string>
+    <string name="fit_fit">完整显示（留黑边）</string>
+
+    <string name="effect_none">直接切换</string>
+    <string name="effect_crossfade">淡入淡出</string>
+    <string name="effect_slide_left">左右滑动</string>
+    <string name="effect_slide_up">上下滑动</string>
+    <string name="effect_zoom">缩放</string>
+    <string name="effect_flip">3D 翻转</string>
+    <string name="effect_cube">立方体</string>
+    <string name="effect_kenburns">缓慢平移缩放</string>
+
+    <string name="schedule_add">添加时间段</string>
+    <string name="schedule_limit">最多可设置 5 条</string>
+    <string name="schedule_edit_title">编辑时间段</string>
+    <string name="schedule_time_fmt">%1$02d:%2$02d</string>
+    <string name="schedule_days_none">未选择星期</string>
+    <string name="schedule_time_invalid">结束时间需与开始时间不同</string>
+    <string name="schedule_enable">启用此时间段</string>
+    <string name="schedule_start">开始时间（点亮屏幕开始播放）</string>
+    <string name="schedule_end">结束时间（停止播放并灭屏）</string>
+    <string name="schedule_repeat">重复</string>
+
+    <string name="bt_desc">保持 BLE 扫描以接收其他相框发来的播放/停止遥控指令。扫描不受屏幕状态影响：灭屏期间仍持续接收；开启"广播/扫描分时复用"后，扫描只在分配的时隙内进行。</string>
+    <string name="remote_receive_enable">接收蓝牙遥控指令</string>
+    <string name="remote_receive_desc">开启后保持 BLE 扫描；关闭后不再为遥控接收启动扫描，可省电，但其他相框发来的遥控指令将不再生效。</string>
+    <string name="manual_pause_enable">手动灭屏后暂停自动唤醒</string>
+    <string name="manual_pause_desc">手动按电源键灭屏后，免打扰时长内不再自动点亮屏幕（含遥控播放指令）；手动开屏或超过时长后自动恢复。定时播放不受影响。</string>
+    <string name="adv_slot_enable">广播/扫描分时复用（实验）</string>
+    <string name="adv_slot_desc">默认关闭。开启后本机 BLE 广播与扫描按固定时隙轮转（6 秒一轮：广播 3.5 秒 + 扫描 2 秒），降低两者长期并存的功耗；分享页前台、传输/组网期间自动让位，灭屏时广播仍然全停（扫描不受屏幕影响）。关闭时行为与旧版一致：广播常开、扫描常开。</string>
+    <string name="manual_hours_fmt">免打扰时长：%d 小时</string>
+    <string name="share_target_stale">设备 %1$s 的信号已过期，可能已离线或分享已关闭，请等待重新扫描到它后再发送</string>
+    <string name="bt_need_connect_perm">需要"附近设备"权限（蓝牙）才能工作</string>
+
+    <string name="screen_admin">屏幕锁定（设备管理员）</string>
+    <string name="screen_admin_on">已激活，可自动灭屏</string>
+    <string name="screen_admin_off">未激活，点击去启用（用于自动灭屏）</string>
+    <string name="battery_whitelist">电池优化白名单</string>
+    <string name="battery_whitelist_on">已忽略电池优化</string>
+    <string name="battery_whitelist_off">点击设置（保持后台常驻）</string>
+    <string name="storage_all">所有文件访问权限</string>
+    <string name="storage_all_on">已授权</string>
+    <string name="storage_all_off">点击去授权（可读取任意目录照片）</string>
+    <string name="overlay_perm">显示在其他应用上层（悬浮窗）</string>
+    <string name="overlay_on">已授权</string>
+    <string name="overlay_off">推荐授权：确保灭屏后能自动拉起播放页</string>
+
+    <string name="day_mon">一</string>
+    <string name="day_tue">二</string>
+    <string name="day_wed">三</string>
+    <string name="day_thu">四</string>
+    <string name="day_fri">五</string>
+    <string name="day_sat">六</string>
+    <string name="day_sun">日</string>
+    <string name="every_day">每天</string>
+
+    <string name="pick_dir_title">选择照片目录</string>
+    <string name="pick_dir_current">当前：%s</string>
+    <string name="pick_dir_use">选择此目录</string>
+    <string name="pick_dir_empty">（空目录）</string>
+    <string name="pick_dir_parent">上级目录</string>
+
+    <string name="notif_channel">相框后台服务</string>
+    <string name="notif_title">电子相框运行中</string>
+    <string name="notif_text">定时播放与蓝牙遥控已就绪</string>
+
+    <string name="admin_desc">需要设备管理员权限才能在停止播放时自动锁定屏幕（灭屏）。本应用仅使用"锁定屏幕"功能，不会做其他任何管理操作。</string>
+    <string name="admin_explain">自动灭屏需要激活设备管理员</string>
+
+    <!-- 单次播放时长 -->
+    <string name="play_duration">单次播放时长</string>
+    <string name="play_duration_fmt">%d 分钟</string>
+    <string name="play_duration_desc">每次亮屏（收到遥控播放、双击亮屏等）后播放此时长，到时自动停止并灭屏；再次收到遥控播放指令重新计时。定时播放不受限制。</string>
+
+    <!-- BLE 遥控播放 -->
+    <string name="section_remote">BLE 遥控播放</string>
+    <string name="remote_desc">点击"开始播放"后本机持续发送 BLE 遥控广播：开启了"接收蓝牙遥控指令"的其他相框将被唤醒并播放相册；点击"停止播放"，对方停止播放并灭屏。多台相框同时开启会互相影响，建议同一时刻只在一台设备上开启。</string>
+    <string name="remote_play">开始播放</string>
+    <string name="remote_stop">停止播放</string>
+    <string name="remote_state">广播状态</string>
+    <string name="remote_state_on">正在广播播放指令</string>
+    <string name="remote_state_starting">正在启动广播…（若长时间无变化请检查蓝牙与权限）</string>
+    <string name="remote_state_off">未广播（已停止）</string>
+    <string name="remote_state_stopping">正在发送停止指令（约 5 秒）</string>
+    <string name="remote_state_played">已发送播放指令</string>
+    <string name="remote_state_stopped_sent">已停止（播放指令已发送完毕）</string>
+    <string name="remote_state_blocked_screen">广播不可用：屏幕已关闭（含伪灭屏）</string>
+    <string name="remote_state_blocked_share">广播不可用：分享页占用蓝牙</string>
+    <string name="remote_state_failed">广播不可用：启动失败，已降级为仅扫描</string>
+    <string name="remote_duration">指令广播时长</string>
+    <string name="remote_need_bt_on">请先打开系统蓝牙</string>
+    <string name="remote_started">已开始遥控广播</string>
+    <string name="remote_stopped">已停止遥控广播</string>
+
+    <!-- 音乐相册 -->
+    <string name="section_music">音乐相册</string>
+    <string name="music_enable">播放背景音乐</string>
+    <string name="music_desc">播放相册时同步播放所选目录中的音乐，停止播放时音乐同步停止。支持 MP3 / M4A / AAC / FLAC / WAV / OGG / OPUS（含一层子目录），音量跟随系统媒体音量。</string>
+    <string name="music_dir">音乐目录</string>
+    <string name="music_dir_none">未设置（点击选择音乐目录）</string>
+    <string name="music_count">共 %d 首乐曲</string>
+    <string name="music_mode">播放模式</string>
+    <string name="music_mode_seq">顺序播放（播完即停）</string>
+    <string name="music_mode_loop">列表循环</string>
+    <string name="music_mode_random">随机播放</string>
+    <string name="music_mode_repeat_one">单曲循环</string>
+    <string name="music_no_dir">请先选择音乐目录</string>
+    <string name="music_dir_selected">已选择音乐目录</string>
+    <string name="pick_music_dir_title">选择音乐目录</string>
+
+    <!-- 删除照片 -->
+    <string name="photo_actions_title">当前内容</string>
+    <string name="photo_action_delete">删除这张</string>
+    <string name="photo_action_share">分享这张照片</string>
+    <string name="photo_action_settings">打开设置</string>
+    <string name="delete_photo_title">删除文件</string>
+    <string name="delete_photo_msg">图片/视频将移入相册目录下的 .picshow_trash 回收站文件夹，误删可在文件管理器中移回恢复。</string>
+    <string name="photo_deleted">已删除（可在 .picshow_trash 中找回）</string>
+    <string name="photo_delete_failed">删除失败：需要"所有文件访问"权限（设置 → 屏幕与权限）</string>
+
+    <!-- 伪灭屏 -->
+    <string name="fake_screen_off">双击暂停时使用伪灭屏</string>
+    <string name="fake_screen_off_desc">关闭（默认）：双击暂停后画面保持不变（视频定格在当前帧、照片停留在当前这张），再次双击从暂停位置继续播放。开启：双击暂停改为显示纯黑最低亮度的伪灭屏覆盖层——该分支下画面必然不可见，但播放器仍保留，再次双击会从暂停位置续播；系统屏幕超时后自动真灭屏。</string>
+    <string name="play_paused">已暂停，双击屏幕继续</string>
+    <string name="play_resumed">已恢复播放，双击屏幕可再次暂停</string>
+
+    <!-- 照片分享 -->
+    <string name="section_share">照片分享</string>
+    <string name="share_enable">允许接收其他设备分享的照片</string>
+    <string name="share_desc">开启后本机监听局域网端口并通过蓝牙广播通告"可接收"：其他装有本应用的照片分享给本机后，照片自动保存到照片目录的 Received 文件夹并加入播放。两台设备在同一 WiFi 下直连传输；不在同一网络时自动通过 WiFi 直连（P2P）建立链路传输。</string>
+    <string name="share_state">接收状态</string>
+    <string name="share_state_on">已就绪</string>
+    <string name="share_state_starting">正在启动…（若长时间无变化请检查 WiFi/蓝牙与权限）</string>
+    <string name="share_state_off">已关闭</string>
+    <string name="share_activity_label">发送到电子相框</string>
+    <string name="share_title">分享到其他相框</string>
+    <string name="share_close">关闭</string>
+    <string name="share_photo_summary">已选 %d 个文件（照片/视频），选择设备后点击发送</string>
+    <string name="share_searching">正在搜索附近的电子相框…\n请确认对方已安装本应用并开启"照片分享"</string>
+    <string name="share_need_perm">缺少"附近设备"权限，无法搜索设备</string>
+    <string name="share_need_location_perm">缺少"位置信息"权限</string>
+    <string name="share_need_location_perm_desc">WiFi 直连的系统广播要求"位置信息"权限（Android 13 及以上也一样，授予"附近设备"不会自动包含它）。不授权时仍可同一局域网传输，但 WiFi 直连会收不到组状态、可能连不上。请在应用详情页 → 权限 中允许"位置信息"。</string>
+    <string name="share_perm_denied">权限未授予，无法开启照片分享</string>
+    <string name="share_perm_denied_desc">请在应用详情页 → 权限 中允许"附近设备"（Android 12 及以上）与"位置信息"（WiFi 直连系统广播必需），然后重新打开"照片分享"开关。</string>
+    <string name="share_scan_blocked">搜索被系统拒绝，请下拉快捷开关关闭再打开蓝牙，会自动重试</string>
+    <string name="share_need_bt_on">请先打开系统蓝牙</string>
+    <string name="share_device_default">相框 %s</string>
+    <string name="share_device_info">IP %1$s · 信号 %2$d dBm</string>
+    <string name="share_send_to">发送</string>
+    <string name="share_selected">已选择</string>
+    <string name="share_no_photo">没有可发送的照片或视频</string>
+    <string name="share_connecting">正在连接 %s…</string>
+    <string name="share_p2p_connecting">不在同一局域网，正在通过 WiFi 直连 %s…</string>
+    <string name="share_sending_fmt">正在发送第 %1$d/%2$d 个文件（%3$d%%）到 %4$s</string>
+    <string name="share_done">发送完成：%d 个文件已发送到 %s</string>
+    <string name="share_fail_fmt">发送失败：%s</string>
+    <string name="share_fail_reach">无法连接设备（局域网与 WiFi 直连均失败，请确认两台设备距离与 WiFi/蓝牙已打开）</string>
+    <string name="share_retry">重试</string>
+    <string name="share_notif_channel">照片接收</string>
+    <string name="share_receiving">正在接收照片</string>
+    <string name="share_recv_progress">已收 %1$d 张：%2$s</string>
+    <string name="share_recv_done_title">照片接收完成</string>
+    <string name="share_recv_done_fmt">成功 %1$d 张，失败 %2$d 张，已存入照片目录的 Received 文件夹</string>
+
+    <string name="play_mode">播放内容</string>
+    <string name="play_mode_photos">仅相片</string>
+    <string name="play_mode_videos">仅视频</string>
+    <string name="play_mode_mixed">混合（视频段 + 照片段）</string>
+    <string name="play_mode_desc">混合模式：先播放视频段，累计到设定时长后播完当前视频即结束；随后播放与视频段实际时长等长的照片段，循环往复。</string>
+    <string name="video_seg">视频段时长</string>
+    <string name="video_seg_fmt">%d 分钟</string>
+    <string name="video_seg_desc">视频段累计播放到达该时长后结束（不切断当前视频）；随后的照片段按其实际时长播放。范围 1~60 分钟，默认 10 分钟。仅混合模式生效。</string>
+</resources>

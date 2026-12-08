@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_primary">#FF1565C0</color>
+    <color name="brand_secondary">#FF42A5F5</color>
+    <color name="bg_light">#FFF6F8FB</color>
+    <color name="text_secondary">#FF5F6368</color>
+    <color name="divider">#FFE0E0E0</color>
+    <color name="chip_bg">#FFF1F3F4</color>
+    <color name="chip_bg_selected">#FF1565C0</color>
+    <color name="scan_hint">#FF9AA0A6</color>
+</resources>
